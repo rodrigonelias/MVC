@@ -1,0 +1,16 @@
+# Para iniciar a máquina virtual
+#criar o ambiente - python -m venv venv
+#Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+# por powershell - .\venv\Scripts\Activate.ps1
+# por cmd - venv\Scripts\activate
+
+
+# gerar arquivo pylint com configurações - pylint --generate-rcfile | out-file -encoding utf8 .pylintrc
+
+#instalar o hook - pip install pre-commit 
+#instalação do pre-commit - pre-commit install
+#documentação - https://pre-commit.com/
+
+#pip install mock-alchemy
+
+#atualizar os pacotes no arquivo requirements.txt - venv/bin/pip freeze > requirements.txt
